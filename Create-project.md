@@ -5,6 +5,7 @@ How I create this project backend with micronaut:
 2. Install Postman
 
 `sudo snap install postman`
+`sudo snap switch --channel=candidate postman`
 
 3. Use sdk to install jdk and micronaut
 
