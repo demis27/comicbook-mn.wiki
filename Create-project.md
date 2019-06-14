@@ -1,5 +1,14 @@
 How I create this project backend with micronaut:
 
+1. Install [sdkman](https://sdkman.io) to install JDK and micronaut
+
+2. Use sdk to install jdk and micronaut
+
+`sdk install java 11.0.3-zulu`
+`sdk install micronaut 1.1.3`
+
+3. Create backend project
+
 `mn create-federation -b=maven -l=java -s=org.demis27.comicbook.api.api,org.demis27.comicbook.data.data,org.demis27.comicbook.paging.paging,org.demis27.comicbook.business.business,org.demis27.comicbook.import-export.import-export -x backend`
 
 
