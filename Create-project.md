@@ -14,6 +14,8 @@ How I create this project backend with micronaut:
 
 4. Install docker/docker-compose
 
+Post installation
+
 `$sudo addgroup --system docker $sudo adduser $USER docker $newgrp docker`
 
 5. Create backend project
